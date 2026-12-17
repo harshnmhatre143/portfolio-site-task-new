@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harsh Mhatre | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Harsh Mhatre</strong>
+    <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <button id="themeBtn" class="btn" type="button">Dark mode</button>
+  </header>
+  <main>
+    <section class="hero" id="about">
+      <h1>Full-Stack Developer</h1>
+      <p>Computer Engineering student building web apps with React, Next.js, Node.js and MongoDB.</p>
+      <a class="btn" href="#projects">See My Projects</a>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills"><li>JavaScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Tailwind CSS</li><li>Redux</li><li>JWT</li><li>Git</li></ul>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+      <article class="card">
+        <h3>Ecom-MERN</h3>
+        <p>An e-commerce web app built on the MERN stack.</p>
+        <a class="btn" href="https://github.com/harshnmhatre143/Ecom-MERN">View Code</a>
+      </article>
+      <article class="card">
+        <h3>ChhotaURL</h3>
+        <p>A URL shortener project.</p>
+        <a class="btn" href="https://github.com/harshnmhatre143/ChhotaURL">View Code</a>
+      </article>
+      <article class="card">
+        <h3>PassOp</h3>
+        <p>A password manager project.</p>
+        <a class="btn" href="https://github.com/harshnmhatre143/PassOp-Passwordmanager">View Code</a>
+      </article>
+      <article class="card">
+        <h3>To-do List</h3>
+        <p>A simple app to keep track of tasks.</p>
+        <a class="btn" href="https://github.com/harshnmhatre143/todo-list-app">View Code</a>
+      </article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="email">Your email</label>
+        <input id="email" type="email" placeholder="you@example.com">
+        <p id="emailMsg" aria-live="polite"></p>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <footer>GitHub: <a href="https://github.com/harshnmhatre143">github.com/harshnmhatre143</a></footer>
+  <button id="topBtn" class="btn" type="button" hidden>Back to top</button>
+  <script src="script.js"></script>
+</body>
+</html>
